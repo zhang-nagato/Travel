@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:59:12.760Z",
+  "updatedAt": "2026-12-24T08:00:51.088Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2173,7 +2173,8 @@
       "urcove": "https://images.seeklogo.com/logo-png/45/2/urcove-by-hyatt-logo-png_seeklogo-451113.png",
       "hyatt-house": "https://cdn.worldvectorlogo.com/logos/hyatt-house-1.svg",
       "orient-express": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhgsyIwEI3PXsAiCVDynHL099L8rJK34uJBfeyye9tqA&s=10",
-      "sofitel-legend": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sofitel_Legend_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      "sofitel-legend": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sofitel_Legend_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "capella": "https://static.techsembly.com/wkrsXQH7rFhvzySLjWH8eT4t"
     },
     "brandFull": {},
     "moFans": {

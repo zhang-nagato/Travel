@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:36:40.466Z",
+  "updatedAt": "2026-12-24T07:37:15.266Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2144,7 +2144,8 @@
       "luxury-collection": "https://images.seeklogo.com/logo-png/30/2/the-luxury-collection-logo-png_seeklogo-307331.png",
       "jw-marriott": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/JWMarriott.svg/1280px-JWMarriott.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "tribute-portfolio": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/0F5JM_tribute-logo/tribute-logo.svg",
-      "design-hotels": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/15/Design_Hotels_logo.svg/1280px-Design_Hotels_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      "design-hotels": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/15/Design_Hotels_logo.svg/1280px-Design_Hotels_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "mgm-collection": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoOrezR2YURDEgALRFk7F1WuOfZ79sh5GSgDWzFRLzHH0NR9ptcnOCha9T&s=10"
     },
     "brandFull": {},
     "moFans": {

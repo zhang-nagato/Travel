@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:40:41.594Z",
+  "updatedAt": "2026-12-24T08:41:21.697Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2331,7 +2331,8 @@
       "mo-jakarta": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3liYUhQZGsxZTluNFkyN2hnSzd5LnBuZyJ9:mandarin-oriental-hotel-group:0mi7cs1B6aky3XbteHOWoI43aDyEw-mVdS9hg9cswUM",
       "mo-desaru-coast": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1pValJ1UkROM0tOS3ptN0x6WjhHLnBuZyJ9:mandarin-oriental-hotel-group:vykzxwTtyMsqYJAX0FsamE56p8vcTXksjUsAeOkwvgU",
       "mo-munich": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2t6OUJmVGdHWndXUFdjMkszaFFyLnBuZyJ9:mandarin-oriental-hotel-group:WxCDPFuZ55mTJJDMZd6NcDpf1JOMKFoX-2Sk24eIgO4",
-      "mo-vienna": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/gJuzGRUhMkPkxheFfg2w.png"
+      "mo-vienna": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/gJuzGRUhMkPkxheFfg2w.png",
+      "mo-amsterdam": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/MHZoeVCBctQ7CntVRZ2z.png"
     }
   },
   "manualLitBrands": [],

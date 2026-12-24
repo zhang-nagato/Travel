@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:06:04.841Z",
+  "updatedAt": "2026-12-24T08:06:19.593Z",
   "stays": [
     {
       "id": "stay-001",
@@ -523,7 +523,7 @@
       "confirmationNumber": "",
       "hotelName": "MGM Reserve Qingdao",
       "brand": "MGM Resorts",
-      "brandId": null,
+      "brandId": "mgm-resorts",
       "originalChain": "MGM Resorts",
       "group": "Independent & Regional",
       "tier": "Luxury",
@@ -547,11 +547,11 @@
       "costFreeNights": 0,
       "pointsNights": 0,
       "paymentMethod": "Cash",
-      "overallRating": 0,
-      "roomsRating": 0,
-      "serviceRating": 0,
-      "locationRating": 0,
-      "foodRating": 0,
+      "overallRating": 3,
+      "roomsRating": 4,
+      "serviceRating": 3,
+      "locationRating": 2,
+      "foodRating": 3,
       "notes": "",
       "basePointsEarned": 0,
       "bonusPointsEarned": 0,

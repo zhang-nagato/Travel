@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:57:07.709Z",
+  "updatedAt": "2026-12-24T12:57:44.259Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2339,7 +2339,8 @@
       "hyatt-studios": "https://images.squarespace-cdn.com/content/v1/68cdbac861f49422a88cd4df/1778857884196-0WET3XJNR6HJBCZOGTUD/Hyatt+Studios+Logo.png",
       "impression-secrets": "https://vacations.united.com/globalassets/images/suppliers/hic/imp-logo-nm-black-rgb.png",
       "hyatt-ziva": "https://wp.logos-download.com/wp-content/uploads/2024/02/Hyatt_Zilara__Hyatt_Ziva_Resorts_Logo.png?dl",
-      "emblems": "https://www.emblemscollection.com/wp-content/themes/emblems-new-design/img/Gold_MEDALLION_EMBLEMS_RGB3.svg"
+      "emblems": "https://www.emblemscollection.com/wp-content/themes/emblems-new-design/img/Gold_MEDALLION_EMBLEMS_RGB3.svg",
+      "mgallery": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mgallery.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     },
     "brandFull": {},
     "moFans": {

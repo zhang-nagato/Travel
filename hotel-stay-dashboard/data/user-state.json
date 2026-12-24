@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:07:22.407Z",
+  "updatedAt": "2026-12-24T08:07:35.464Z",
   "stays": [
     {
       "id": "stay-001",
@@ -333,10 +333,10 @@
       "pointsNights": 0,
       "paymentMethod": "Cash",
       "overallRating": 5,
-      "roomsRating": 0,
-      "serviceRating": 0,
-      "locationRating": 0,
-      "foodRating": 0,
+      "roomsRating": 5,
+      "serviceRating": 4,
+      "locationRating": 5,
+      "foodRating": 5,
       "notes": "",
       "basePointsEarned": 0,
       "bonusPointsEarned": 0,

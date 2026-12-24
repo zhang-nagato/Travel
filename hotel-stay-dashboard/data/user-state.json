@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:29:21.397Z",
+  "updatedAt": "2026-12-24T12:29:41.959Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2330,7 +2330,8 @@
       "home2-suites": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Home2_Suites_by_Hilton_logo.svg/3840px-Home2_Suites_by_Hilton_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "avid": "https://design.avidhotels.com/assets/img/avid_Primary_RGB.png",
       "staybridge": "https://upload.wikimedia.org/wikipedia/en/c/c0/Staybridge_Suites_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-      "atwell": "https://development.ihg.com/sites/ihgplc/files/ihg/brand-logo/atwell-suites-logo.png"
+      "atwell": "https://development.ihg.com/sites/ihgplc/files/ihg/brand-logo/atwell-suites-logo.png",
+      "candlewood": "https://upload.wikimedia.org/wikipedia/en/7/77/Candlewood_Suites_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     "brandFull": {},
     "moFans": {

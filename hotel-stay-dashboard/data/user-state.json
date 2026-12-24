@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:38:09.258Z",
+  "updatedAt": "2026-12-24T07:38:48.216Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2134,7 +2134,6 @@
   },
   "customIcons": {
     "brands": {
-      "ac-hotels": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AC_Hotels_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "ritz-carlton-reserve": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/10/I5LHF_RCRlogo2/RCRlogo2.png",
       "st-regis": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/IJJ60_regis-logo/regis-logo.svg",
       "the-grand-hotel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3lVePkRNjaNj2ljYFnKMkgxYQGnP2r40QqwBV5j0DaCCEq3COnCsFyS_&s=10",

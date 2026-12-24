@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:13:50.647Z",
+  "updatedAt": "2026-12-24T08:13:55.881Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2318,9 +2318,7 @@
       "mo-pudong-shanghai": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2FYcU0xQVN4TVl1VDRWdEtSTWF2LnBuZyJ9:mandarin-oriental-hotel-group:8w962apu-id5uL1oU_SJvEDRThdRR3JS3cf-2T-LnYI"
     }
   },
-  "manualLitBrands": [
-    "luxury-collection"
-  ],
+  "manualLitBrands": [],
   "manualLitFans": [],
   "manualLitProperties": []
 }

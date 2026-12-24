@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:45:07.797Z",
+  "updatedAt": "2026-12-24T07:45:34.884Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2155,7 +2155,8 @@
       "element": "https://upload.wikimedia.org/wikipedia/commons/1/16/Element_inspired_by_westin_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "lxr": "https://images.seeklogo.com/logo-png/56/2/lxr-hotel-logo-png_seeklogo-561990.png",
       "doubletree": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN1lm0j5YL-_rlWxsmJVeNo5Ztgtk0YBjb6z1039slmUBKPEq57X91-O0&s=10",
-      "intercontinental": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/51/InterContinentalLogo.svg/1280px-InterContinentalLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      "intercontinental": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/51/InterContinentalLogo.svg/1280px-InterContinentalLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "vignette": "https://digital.ihg.com/is/image/ihg/Vignette_Collection_Primary_Logo_Black_RGB?fmt=png-alpha"
     },
     "brandFull": {},
     "moFans": {

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:17:19.192Z",
+  "updatedAt": "2026-12-24T12:18:18.066Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2313,7 +2313,8 @@
       "patina": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSbPwIyISgOF3Mt05kKEMlpVSn_WRE5jyI1aWd-nyHIQIk8Z0KgidnnyL1&s=10",
       "protea": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Protea_Hotels_by_Marriott_logo.svg/1280px-Protea_Hotels_by_Marriott_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "springhill": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/SpringHill_Suites_logo.svg/3840px-SpringHill_Suites_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-      "residence-inn": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/3840px-Residence_Inn_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+      "residence-inn": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/3840px-Residence_Inn_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "nomad": "https://nomadhotelcollection.com/wp-content/uploads/2026/04/NOMAD-LOGO-1.png"
     },
     "brandFull": {},
     "moFans": {

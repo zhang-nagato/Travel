@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:35:23.591Z",
+  "updatedAt": "2026-12-24T08:35:40.999Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2320,7 +2320,8 @@
       "mo-landmark-hk": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8nFKB33wA0BOGCg2fEXdvuj8ZILU-ORmUsJW7gk9A3g&s=10",
       "mo-wangfujing-beijing": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1paaWNNUkFhcDc3dW43c1VRY3RYLnBuZyJ9:mandarin-oriental-hotel-group:_Pf-V6Nvav5WVfQvrCeqCuFNYcuOQWsee3aOSyuaEHw",
       "mo-qianmen-beijing": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL0ZUNHJaNTVLQ0RlUjU2S1dONGlBLnBuZyJ9:mandarin-oriental-hotel-group:CeDfU4XErbaTfpZ7dMScqjlOiiUEkA_a1kZrCIr7va8",
-      "mo-shenzhen": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3VGNXhmQlF1ZUJ1VzhuWU5zRHlaLnBuZyJ9:mandarin-oriental-hotel-group:bGjorz4UYqT1bl9P0h7s0I3TPF_Ynwrw8fnEi5iYR-4"
+      "mo-shenzhen": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3VGNXhmQlF1ZUJ1VzhuWU5zRHlaLnBuZyJ9:mandarin-oriental-hotel-group:bGjorz4UYqT1bl9P0h7s0I3TPF_Ynwrw8fnEi5iYR-4",
+      "mo-sanya": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL0tMcmVkUVRKNkR5aTdMNFY3UmcxLnBuZyJ9:mandarin-oriental-hotel-group:_4Z_VHSHZ-mLvFhtAstwQw78e4LuSzElQsBfhIAsJ-o"
     }
   },
   "manualLitBrands": [],

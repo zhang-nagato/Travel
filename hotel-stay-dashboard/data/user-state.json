@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:28:39.593Z",
+  "updatedAt": "2026-12-24T12:29:21.397Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2329,7 +2329,8 @@
       "spark": "https://stories.hilton.com/uploads/2023/01/Spark-by-Hilton-Logo-Color.png",
       "home2-suites": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Home2_Suites_by_Hilton_logo.svg/3840px-Home2_Suites_by_Hilton_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "avid": "https://design.avidhotels.com/assets/img/avid_Primary_RGB.png",
-      "staybridge": "https://upload.wikimedia.org/wikipedia/en/c/c0/Staybridge_Suites_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+      "staybridge": "https://upload.wikimedia.org/wikipedia/en/c/c0/Staybridge_Suites_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "atwell": "https://development.ihg.com/sites/ihgplc/files/ihg/brand-logo/atwell-suites-logo.png"
     },
     "brandFull": {},
     "moFans": {

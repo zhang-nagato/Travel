@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:45:52.725Z",
+  "updatedAt": "2026-12-24T08:46:29.563Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2337,7 +2337,8 @@
       "mo-prague": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2F1c1pmdFZNWDR6a0VacGljdVJrLnBuZyJ9:mandarin-oriental-hotel-group:v5Q84lHyEcu0iGUFATwBlgb0oaZ_Zw7Xoj4bmloAjoE",
       "mo-hyde-park-london": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3NITTk1WFZVYXdLSG9FaUMzaEZHLnBuZyJ9:mandarin-oriental-hotel-group:0w7mUbCHx9pigvSALVjInS-4YTy3siwW5pfYIKTpo2Q",
       "mo-mayfair-london": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1ZZUUFyOUJjQmtZcFR1aTlCTnpOLnBuZyJ9:mandarin-oriental-hotel-group:Humb3cJeQR5JVBVzeniJkemgsY1VCTPO8erGjtVFd5U",
-      "mo-paris": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1ZtamtZbm5Tajh4V1JzMUxnb1FwLnBuZyJ9:mandarin-oriental-hotel-group:sffK4bNbqVqtGd_xoqINngKq7WRMEg9yvcZmxfzns-A"
+      "mo-paris": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1ZtamtZbm5Tajh4V1JzMUxnb1FwLnBuZyJ9:mandarin-oriental-hotel-group:sffK4bNbqVqtGd_xoqINngKq7WRMEg9yvcZmxfzns-A",
+      "mo-lutetia-paris": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/HxjPvwZzWi6Aj8W87325.png"
     }
   },
   "manualLitBrands": [],

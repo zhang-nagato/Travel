@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:47:12.101Z",
+  "updatedAt": "2026-12-24T07:47:30.709Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2159,8 +2159,7 @@
       "vignette": "https://digital.ihg.com/is/image/ihg/Vignette_Collection_Primary_Logo_Black_RGB?fmt=png-alpha",
       "hotel-indigo": "https://upload.wikimedia.org/wikipedia/en/2/28/Hotel_Indigo_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
       "voco": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXDloC0nVa6JNx2xfis9LZEPJ97kQR1TY1umjBl015&s",
-      "hualuxe": "https://development.ihg.com/sites/ihgplc/files/IHG/Hualuxe%20hotels%20and%20resorts/banner-logo.png",
-      "even-hotels": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/Even_Hotels_logo.svg/1280px-Even_Hotels_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      "hualuxe": "https://development.ihg.com/sites/ihgplc/files/IHG/Hualuxe%20hotels%20and%20resorts/banner-logo.png"
     },
     "brandFull": {},
     "moFans": {

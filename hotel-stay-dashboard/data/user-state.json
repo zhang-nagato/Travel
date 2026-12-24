@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:01:15.651Z",
+  "updatedAt": "2026-12-24T08:04:08.449Z",
   "stays": [
     {
       "id": "stay-001",
@@ -805,10 +805,10 @@
       "costFreeNights": 0,
       "pointsNights": 0,
       "paymentMethod": "Cash",
-      "overallRating": 0,
-      "roomsRating": 0,
-      "serviceRating": 0,
-      "locationRating": 0,
+      "overallRating": 2,
+      "roomsRating": 2,
+      "serviceRating": 2,
+      "locationRating": 3,
       "foodRating": 0,
       "notes": "",
       "basePointsEarned": 0,
@@ -2129,6 +2129,21 @@
       "forbesRating": null,
       "forbesNote": "André Fu Architectural Icon — Top 10 World's 50 Best",
       "verificationStatus": "verified",
+      "verifiedYear": 2026
+    },
+    "Hampton by Hilton Hangzhou Tonglu Fuchun River": {
+      "status": "stayed",
+      "city": "Hangzhou",
+      "country": "China",
+      "group": "Hilton",
+      "brand": "Hampton by Hilton",
+      "michelinKeys": null,
+      "michelinNote": "",
+      "worlds50BestRank": null,
+      "worlds50BestYear": null,
+      "forbesRating": null,
+      "forbesNote": "",
+      "verificationStatus": "unverified",
       "verifiedYear": 2026
     }
   },

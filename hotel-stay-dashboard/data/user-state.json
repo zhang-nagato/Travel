@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:20:16.440Z",
+  "updatedAt": "2026-12-24T12:21:27.064Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2316,7 +2316,8 @@
       "residence-inn": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/3840px-Residence_Inn_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "nomad": "https://nomadhotelcollection.com/wp-content/uploads/2026/04/NOMAD-LOGO-1.png",
       "signia": "https://www.hilton.com/modules/assets/svgs/logos/SA.svg",
-      "curio": "https://stories.hilton.com/uploads/2022/04/Curio-Logo-Black_HR-1.png"
+      "curio": "https://stories.hilton.com/uploads/2022/04/Curio-Logo-Black_HR-1.png",
+      "ruby": "https://development.ihg.com/sites/ihgplc/files/2025-10/ruby-new-logo.png"
     },
     "brandFull": {},
     "moFans": {

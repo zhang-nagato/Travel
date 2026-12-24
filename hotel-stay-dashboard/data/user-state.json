@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:25:32.644Z",
+  "updatedAt": "2026-12-24T07:26:34.083Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2137,7 +2137,9 @@
       "ac-hotels": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AC_Hotels_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     },
     "brandFull": {},
-    "moFans": {}
+    "moFans": {
+      "mo-hong-kong": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3NxSEs1c25SWUdETkNHSGlSZ0hGLnBuZyJ9:mandarin-oriental-hotel-group:IiWS8-WrCo32NHwUSJCKLb3OlLejVDaERhmjEgTknrc"
+    }
   },
   "manualLitBrands": [],
   "manualLitFans": [],

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:35:59.666Z",
+  "updatedAt": "2026-12-24T08:36:21.161Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2322,7 +2322,8 @@
       "mo-qianmen-beijing": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL0ZUNHJaNTVLQ0RlUjU2S1dONGlBLnBuZyJ9:mandarin-oriental-hotel-group:CeDfU4XErbaTfpZ7dMScqjlOiiUEkA_a1kZrCIr7va8",
       "mo-shenzhen": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3VGNXhmQlF1ZUJ1VzhuWU5zRHlaLnBuZyJ9:mandarin-oriental-hotel-group:bGjorz4UYqT1bl9P0h7s0I3TPF_Ynwrw8fnEi5iYR-4",
       "mo-sanya": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL0tMcmVkUVRKNkR5aTdMNFY3UmcxLnBuZyJ9:mandarin-oriental-hotel-group:_4Z_VHSHZ-mLvFhtAstwQw78e4LuSzElQsBfhIAsJ-o",
-      "mo-macau": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2VKTUtiREhVRTdhd0F1a0VVZDZCLnBuZyJ9:mandarin-oriental-hotel-group:1k3l_jZdiPord39iRx7XydqxZASyZTHnwuUCmwFm9JM"
+      "mo-macau": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2VKTUtiREhVRTdhd0F1a0VVZDZCLnBuZyJ9:mandarin-oriental-hotel-group:1k3l_jZdiPord39iRx7XydqxZASyZTHnwuUCmwFm9JM",
+      "mo-taipei": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2JtZmY1RFhBWVhwenBFRGNtb3JDLnBuZyJ9:mandarin-oriental-hotel-group:GYDJ_sPpqh5H9EOoQGsb4LHH-AfIY8Na7GULM6H5xWM"
     }
   },
   "manualLitBrands": [],

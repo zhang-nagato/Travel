@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:26:30.452Z",
+  "updatedAt": "2026-12-24T12:26:52.223Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2324,7 +2324,8 @@
       "graduate": "https://www.hilton.com/modules/assets/svgs/logos/GU.svg",
       "tempo": "https://stories.hilton.com/uploads/2022/04/Tempo-Logo-Black-1.png",
       "hilton-garden-inn": "https://stories-editor.hilton.com/wp-content/uploads/2022/04/HGI-Logo-Color_HR-1.png?w=1920&q=75",
-      "motto": "https://stories-editor.hilton.com/wp-content/uploads/2022/04/Motto-Logo-Green_HR-1.png?w=1920&q=75"
+      "motto": "https://stories-editor.hilton.com/wp-content/uploads/2022/04/Motto-Logo-Green_HR-1.png?w=1920&q=75",
+      "tru": "https://stories-editor.hilton.com/wp-content/uploads/2022/04/Tru-Logo-Color_HR-1.png?w=1920&q=75"
     },
     "brandFull": {},
     "moFans": {

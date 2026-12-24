@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:39:12.907Z",
+  "updatedAt": "2026-12-24T07:39:41.424Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2148,7 +2148,8 @@
       "delta-hotels": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Delta_Hotels_logo.svg/1920px-Delta_Hotels_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "gaylord": "https://shop.marriott.com/on/demandware.static/Sites-MBB-US-Site/-/default/dw3376e451/images/brand/gaylord.svg",
       "ac-hotels": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/AC_Hotels_logo.svg/1280px-AC_Hotels_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-      "citizenm": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CitizenM_logo_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      "citizenm": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CitizenM_logo_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "moxy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/1280px-Moxy_Hotels_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
     "brandFull": {},
     "moFans": {

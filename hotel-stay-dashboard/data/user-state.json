@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:40:50.457Z",
+  "updatedAt": "2026-12-24T07:41:37.432Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2152,7 +2152,8 @@
       "moxy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/1280px-Moxy_Hotels_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "four-points": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Four_Points_Logo_neu.svg/3840px-Four_Points_Logo_neu.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "fairfield": "https://upload.wikimedia.org/wikipedia/commons/7/79/Fairfield_by_Marriott_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "element": "https://upload.wikimedia.org/wikipedia/commons/1/16/Element_inspired_by_westin_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      "element": "https://upload.wikimedia.org/wikipedia/commons/1/16/Element_inspired_by_westin_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "lxr": "https://images.seeklogo.com/logo-png/56/2/lxr-hotel-logo-png_seeklogo-561990.png"
     },
     "brandFull": {},
     "moFans": {

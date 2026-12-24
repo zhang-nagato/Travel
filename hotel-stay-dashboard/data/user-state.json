@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:26:55.088Z",
+  "updatedAt": "2026-12-24T07:27:45.238Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2134,7 +2134,8 @@
   },
   "customIcons": {
     "brands": {
-      "ac-hotels": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AC_Hotels_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      "ac-hotels": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AC_Hotels_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "ritz-carlton-reserve": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/10/I5LHF_RCRlogo2/RCRlogo2.png"
     },
     "brandFull": {},
     "moFans": {

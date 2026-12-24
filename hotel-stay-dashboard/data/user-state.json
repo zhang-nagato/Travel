@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:58:20.439Z",
+  "updatedAt": "2026-12-24T07:58:46.173Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2171,7 +2171,8 @@
       "hyatt-place": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hyatt_Place_logo.svg/3840px-Hyatt_Place_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "caption-hyatt": "https://images.seeklogo.com/logo-png/45/2/caption-by-hyatt-logo-png_seeklogo-451107.png",
       "urcove": "https://images.seeklogo.com/logo-png/45/2/urcove-by-hyatt-logo-png_seeklogo-451113.png",
-      "hyatt-house": "https://cdn.worldvectorlogo.com/logos/hyatt-house-1.svg"
+      "hyatt-house": "https://cdn.worldvectorlogo.com/logos/hyatt-house-1.svg",
+      "orient-express": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhgsyIwEI3PXsAiCVDynHL099L8rJK34uJBfeyye9tqA&s=10"
     },
     "brandFull": {},
     "moFans": {

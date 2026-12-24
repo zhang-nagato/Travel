@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T09:00:15.671Z",
+  "updatedAt": "2026-12-24T09:00:50.671Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2348,7 +2348,8 @@
       "mo-costa-navarino": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1pValJ1UkROM0tOS3ptN0x6WjhHLnBuZyJ9:mandarin-oriental-hotel-group:vykzxwTtyMsqYJAX0FsamE56p8vcTXksjUsAeOkwvgU",
       "mo-istanbul": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2tjcXlxSHQxc1lwQ1g5YmdSTDI4LnBuZyJ9:mandarin-oriental-hotel-group:zNeR-7sevhc3umm9qiOciSx21amqdCgdjXyUwkh-lDw",
       "mo-bodrum": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/EnNTne4iuoiLz8nfW6Po.png",
-      "mo-santiago": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2ozb3N2TXVWYkdHaDRCSHNCWFlLLnBuZyJ9:mandarin-oriental-hotel-group:-JcuM3DY1AxlTt_1h0WN6AW9Gx7-Lrdr8fK5MZiJ_yw"
+      "mo-santiago": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2ozb3N2TXVWYkdHaDRCSHNCWFlLLnBuZyJ9:mandarin-oriental-hotel-group:-JcuM3DY1AxlTt_1h0WN6AW9Gx7-Lrdr8fK5MZiJ_yw",
+      "mo-canouan": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2F4NUJyc2VIRkZtTHc5c0ZOeEtILnBuZyJ9:mandarin-oriental-hotel-group:bbmVMcF8V3GPppAnq1hwUVFuZLtLmaQeZQLwmOn9PPA"
     }
   },
   "manualLitBrands": [],

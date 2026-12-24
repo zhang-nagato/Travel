@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:34:44.161Z",
+  "updatedAt": "2026-12-24T07:35:25.921Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2140,7 +2140,8 @@
       "the-grand-hotel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3lVePkRNjaNj2ljYFnKMkgxYQGnP2r40QqwBV5j0DaCCEq3COnCsFyS_&s=10",
       "midtown-richardson": "https://www.midtownrichardson.com/assets/img/LOGO_2.png",
       "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10",
-      "edition": "assets/custom/edition.svg?v=e29ed779"
+      "edition": "assets/custom/edition.svg?v=e29ed779",
+      "luxury-collection": "https://images.seeklogo.com/logo-png/30/2/the-luxury-collection-logo-png_seeklogo-307331.png"
     },
     "brandFull": {},
     "moFans": {

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:50:10.333Z",
+  "updatedAt": "2026-12-24T07:50:30.233Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2163,7 +2163,8 @@
       "even-hotels": "https://upload.wikimedia.org/wikipedia/en/3/3f/EVEN_Hotels_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
       "park-hyatt": "https://luxurylifestyleawards.com/wp-content/uploads/2019/07/logo-park-hyatt.png",
       "miraval": "https://images.seeklogo.com/logo-png/45/2/miraval-resorts-logo-png_seeklogo-451117.png",
-      "grand-hyatt": "https://www.cathaypacific.com/content/dam/focal-point/cx/am-partner/holidays/hotel/grand-hyatt-photos/grand-hyatt-logo.originalimage.png"
+      "grand-hyatt": "https://www.cathaypacific.com/content/dam/focal-point/cx/am-partner/holidays/hotel/grand-hyatt-photos/grand-hyatt-logo.originalimage.png",
+      "andaz": "https://images.seeklogo.com/logo-png/34/2/andaz-logo-png_seeklogo-346483.png"
     },
     "brandFull": {},
     "moFans": {

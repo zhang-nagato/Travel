@@ -47,6 +47,10 @@
             <option value="JPY">JPY ¥</option>
           </select>
 
+          <button type="button" class="icon-btn sync-pill" id="btn-github-sync" title="GitHub 仓库实时同步设置">
+            <span class="sync-dot is-readonly" id="gh-sync-dot"></span>
+            <span id="gh-sync-label">GitHub 同步</span>
+          </button>
           <button type="button" class="icon-btn" id="btn-io-modal" title="导入 / 导出 CSV & JSON">导入/导出</button>
           <button type="button" class="icon-btn primary" id="btn-add-stay">+ 新增</button>
           <button type="button" class="icon-btn square" id="btn-theme" aria-label="切换明暗主题"></button>
@@ -92,8 +96,8 @@
 
   <!-- Editorial Colophon Footer -->
   <footer class="site-footer">
-    <span>THE STAY ARCHIVE · Editorial Bento Edition · 数据源：<code class="mono">Stays.xlsx</code></span>
-    <span>配置目录：<code class="mono">data/awardsRegistry.json</code> · <code class="mono">data/moFanRegistry.json</code> · <code class="mono">assets/logos/</code> · <code class="mono">assets/mo-fans/</code></span>
+    <span>THE STAY ARCHIVE · Editorial Bento Edition · 数据源：<code class="mono">data/user-state.json</code> / <code class="mono">Stays.xlsx</code></span>
+    <span>配置目录：<code class="mono">data/awardsRegistry.json</code> · <code class="mono">data/moFanRegistry.json</code> · <code class="mono">assets/logos/</code> · <code class="mono">assets/custom/</code></span>
   </footer>
 
   <!-- Slide-Over Detail Drawer -->
@@ -113,6 +117,7 @@
   <script src="data/bundle-data.js"></script>
   <script src="js/svgIcons.js"></script>
   <script src="js/store.js"></script>
+  <script src="js/githubSync.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/app.js"></script>
 </body>

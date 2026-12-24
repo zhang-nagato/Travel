@@ -2177,6 +2177,120 @@ textarea.form-control {
   display: block;
 }
 
+/* ---------- GitHub Direct Sync Controls & Modal ---------- */
+
+.sync-pill {
+  gap: 7px;
+  padding: 0 12px;
+}
+
+.sync-pill.is-synced {
+  border-color: rgba(45, 106, 79, 0.35);
+  color: var(--ink-primary);
+}
+
+.sync-pill.is-error {
+  border-color: rgba(166, 43, 43, 0.45);
+  color: var(--accent-michelin);
+}
+
+.sync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink-muted);
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+
+.sync-dot.is-readonly {
+  background: #9E968C;
+}
+
+.sync-dot.is-idle,
+.sync-dot.is-synced {
+  background: var(--accent-jade);
+}
+
+.sync-dot.is-pending,
+.sync-dot.is-syncing,
+.sync-dot.is-pulling {
+  background: var(--accent-brass);
+  animation: syncPulse 1.2s ease-in-out infinite;
+}
+
+.sync-dot.is-error {
+  background: var(--accent-michelin);
+}
+
+@keyframes syncPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.82); }
+}
+
+.sync-status-card {
+  padding: 13px 15px;
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sync-status-card.is-error {
+  border-color: rgba(166, 43, 43, 0.4);
+  background: rgba(166, 43, 43, 0.05);
+}
+
+.sync-token-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.sync-guide {
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  font-size: 0.76rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.sync-guide summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink-primary);
+  user-select: none;
+}
+
+.sync-guide ol {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sync-guide a {
+  color: var(--accent-brass);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sync-actions-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
 .site-footer {
   max-width: 1480px;
   margin: 0 auto;

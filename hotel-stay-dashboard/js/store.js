@@ -134,6 +134,11 @@
     }
 
     const savedCustom = (saved && saved.customIcons) || {};
+    const syncMeta = {
+      updatedAt: (saved && saved.updatedAt) || null,
+      dirty: Boolean(saved && saved.dirty),
+      lastSyncedSha: (saved && saved.lastSyncedSha) || null
+    };
     const state = {
       stays: saved && Array.isArray(saved.stays) ? saved.stays : deepClone(seed.staysData.stays || []),
       wishlist: saved && Array.isArray(saved.wishlist) ? saved.wishlist : deepClone(seed.staysData.wishlist || []),
@@ -175,14 +180,25 @@
     };
 
     const listeners = new Set();
+    const mutationListeners = new Set();
+    const persistErrorListeners = new Set();
 
     function notify() {
       listeners.forEach(fn => fn(state));
     }
 
+    function notifyMutation(reason) {
+      mutationListeners.forEach(fn => {
+        try { fn(reason, state); } catch (e) {}
+      });
+    }
+
     function persist() {
       try {
         global.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          updatedAt: syncMeta.updatedAt,
+          dirty: syncMeta.dirty,
+          lastSyncedSha: syncMeta.lastSyncedSha,
           stays: state.stays,
           wishlist: state.wishlist,
           awards: state.awards,
@@ -193,12 +209,86 @@
           theme: state.theme,
           displayCurrency: state.displayCurrency
         }));
-      } catch (err) {}
+        return true;
+      } catch (err) {
+        persistErrorListeners.forEach(fn => {
+          try { fn(err); } catch (e) {}
+        });
+        return false;
+      }
+    }
+
+    function commitMutation(reason) {
+      syncMeta.updatedAt = new Date().toISOString();
+      syncMeta.dirty = true;
+      persist();
+      notify();
+      notifyMutation(reason || 'update archive data');
     }
 
     function subscribe(fn) {
       listeners.add(fn);
       return () => listeners.delete(fn);
+    }
+
+    function subscribeMutation(fn) {
+      mutationListeners.add(fn);
+      return () => mutationListeners.delete(fn);
+    }
+
+    function subscribePersistError(fn) {
+      persistErrorListeners.add(fn);
+      return () => persistErrorListeners.delete(fn);
+    }
+
+    function getSyncMeta() {
+      return Object.assign({}, syncMeta);
+    }
+
+    function getSyncPayload() {
+      if (!syncMeta.updatedAt) syncMeta.updatedAt = new Date().toISOString();
+      return {
+        version: '2.1.0',
+        updatedAt: syncMeta.updatedAt,
+        stays: state.stays,
+        wishlist: state.wishlist,
+        awards: state.awards,
+        customIcons: state.customIcons,
+        manualLitBrands: state.manualLitBrands,
+        manualLitFans: state.manualLitFans,
+        manualLitProperties: state.manualLitProperties
+      };
+    }
+
+    function markSynced(remoteSha, updatedAt) {
+      syncMeta.dirty = false;
+      if (remoteSha) syncMeta.lastSyncedSha = remoteSha;
+      if (updatedAt) syncMeta.updatedAt = updatedAt;
+      persist();
+    }
+
+    function applyRemoteState(data, meta) {
+      if (!data || typeof data !== 'object') return false;
+      if (Array.isArray(data.stays)) state.stays = deepClone(data.stays);
+      if (Array.isArray(data.wishlist)) state.wishlist = deepClone(data.wishlist);
+      if (data.awards && typeof data.awards === 'object') state.awards = deepClone(data.awards);
+      if (data.customIcons && typeof data.customIcons === 'object') {
+        state.customIcons = {
+          brands: deepClone(data.customIcons.brands || {}),
+          brandFull: deepClone(data.customIcons.brandFull || {}),
+          moFans: deepClone(data.customIcons.moFans || {})
+        };
+      }
+      if (Array.isArray(data.manualLitBrands)) state.manualLitBrands = deepClone(data.manualLitBrands);
+      if (Array.isArray(data.manualLitFans)) state.manualLitFans = deepClone(data.manualLitFans);
+      if (Array.isArray(data.manualLitProperties)) state.manualLitProperties = deepClone(data.manualLitProperties);
+
+      syncMeta.dirty = false;
+      syncMeta.updatedAt = (meta && meta.updatedAt) || data.updatedAt || new Date().toISOString();
+      if (meta && meta.remoteSha) syncMeta.lastSyncedSha = meta.remoteSha;
+      persist();
+      notify();
+      return true;
     }
 
     function getGroupColor(groupId) {
@@ -766,11 +856,10 @@
         next.paymentMethod = inferPaymentMethod(next.costCash, next.costPoints, next.costFreeNights);
       }
       state.stays[idx] = next;
-      persist();
-      notify();
+      commitMutation(`update stay ${next.hotelName || id}`);
     }
 
-    function addStay(record) {
+    function addStay(record, opts) {
       const resolved = resolveBrand(null, record.brand);
       const id = 'stay-' + Date.now().toString(36);
       const newRec = Object.assign({
@@ -787,15 +876,16 @@
       }, record, { id });
       newRec.paymentMethod = record.paymentMethod || inferPaymentMethod(newRec.costCash, newRec.costPoints, newRec.costFreeNights);
       state.stays.unshift(newRec);
-      persist();
-      notify();
+      if (!opts || !opts.silentMutation) {
+        commitMutation(`add stay ${newRec.hotelName || id}`);
+      }
       return newRec;
     }
 
     function deleteStay(id) {
+      const target = state.stays.find(s => s.id === id);
       state.stays = state.stays.filter(s => s.id !== id);
-      persist();
-      notify();
+      commitMutation(`delete stay ${(target && target.hotelName) || id}`);
     }
 
     function convertWishlistToStay(wishId) {
@@ -807,11 +897,10 @@
       dOut.setDate(dOut.getDate() + 1);
       copy.checkOutDate = formatISODateLocal(dOut);
       copy.nights = 1;
-      const added = addStay(copy);
+      const added = addStay(copy, { silentMutation: true });
       if (state.awards[w.hotelName]) state.awards[w.hotelName].status = 'stayed';
       state.wishlist = state.wishlist.filter(x => x.id !== wishId);
-      persist();
-      notify();
+      commitMutation(`convert wishlist ${w.hotelName || wishId} to stay`);
       return added;
     }
 
@@ -823,40 +912,35 @@
         forbesRating: null, forbesNote: '', verificationStatus: 'verified', verifiedYear: new Date().getFullYear()
       };
       state.awards[hotelName] = Object.assign({}, existing, patch);
-      persist();
-      notify();
+      commitMutation(`update award ${hotelName}`);
     }
 
     function setCustomIcon(type, key, urlOrDataUrl) {
       if (!state.customIcons[type]) state.customIcons[type] = {};
       if (urlOrDataUrl) state.customIcons[type][key] = urlOrDataUrl;
       else delete state.customIcons[type][key];
-      persist();
-      notify();
+      commitMutation(`${urlOrDataUrl ? 'update' : 'reset'} custom icon ${key}`);
     }
 
     function toggleManualBrandStamp(brandId) {
       const idx = state.manualLitBrands.indexOf(brandId);
       if (idx >= 0) state.manualLitBrands.splice(idx, 1);
       else state.manualLitBrands.push(brandId);
-      persist();
-      notify();
+      commitMutation(`toggle brand stamp ${brandId}`);
     }
 
     function toggleManualFanStamp(fanId) {
       const idx = state.manualLitFans.indexOf(fanId);
       if (idx >= 0) state.manualLitFans.splice(idx, 1);
       else state.manualLitFans.push(fanId);
-      persist();
-      notify();
+      commitMutation(`toggle fan stamp ${fanId}`);
     }
 
     function toggleManualPropertyStamp(propId) {
       const idx = state.manualLitProperties.indexOf(propId);
       if (idx >= 0) state.manualLitProperties.splice(idx, 1);
       else state.manualLitProperties.push(propId);
-      persist();
-      notify();
+      commitMutation(`toggle property stamp ${propId}`);
     }
 
     function setTheme(theme) {
@@ -882,7 +966,7 @@
       state.manualLitFans = [];
       state.manualLitProperties = [];
       resetFilters();
-      notify();
+      commitMutation('reset archive to Stays.xlsx seed');
     }
 
     /* ---------- CSV & JSON I/O ---------- */
@@ -999,8 +1083,7 @@
 
       if (!parsed.length) throw new Error('未能识别出有效的入住记录，请检查表头字段');
       state.stays = mode === 'replace' ? parsed : parsed.concat(state.stays);
-      persist();
-      notify();
+      commitMutation(`import ${parsed.length} stays via CSV (${mode})`);
       return parsed.length;
     }
 
@@ -1040,8 +1123,7 @@
       } else {
         throw new Error('JSON 格式不正确');
       }
-      persist();
-      notify();
+      commitMutation('import archive JSON backup');
       return importedCount;
     }
 
@@ -1050,7 +1132,8 @@
     return {
       state, brandMatrix, moFanRegistry, dropdownOptions, logoManifest, moFanManifest,
       groupMap, brandById, propertyById,
-      subscribe, notify,
+      subscribe, notify, subscribeMutation, subscribePersistError,
+      getSyncMeta, getSyncPayload, markSynced, applyRemoteState,
       getGroupColor, getGroupNameZh, resolveBrand,
       getStayMetricValue, formatMetricValue, formatCurrency, convertAmount,
       getStayYear, getTodayISO, parseISODateLocal, formatISODateLocal,

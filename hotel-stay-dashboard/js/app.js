@@ -10,6 +10,33 @@
   const esc = Icons.esc;
 
   const store = global.createArchiveStore();
+  const ghSync = typeof global.createGitHubSync === 'function'
+    ? global.createGitHubSync(store, { onToast: showToast })
+    : null;
+
+  store.subscribePersistError((err) => {
+    const isQuota = err && (err.name === 'QuotaExceededError' || err.code === 22);
+    if (isQuota) {
+      showToast('本地存储空间已满（5MB 上限）！请绑定「GitHub 同步」直传图片或导出后清理大图');
+    } else {
+      showToast('浏览器拒绝写入本地存储（可能处于无痕/受限模式），请绑定「GitHub 同步」保存数据');
+    }
+  });
+
+  function resolveIconUrl(url) {
+    if (!url) return null;
+    return ghSync ? ghSync.resolveDisplayUrl(url) : url;
+  }
+
+  function resolveIconMap(mapObj) {
+    if (!mapObj || !ghSync) return mapObj || {};
+    const out = {};
+    Object.keys(mapObj).forEach(k => {
+      out[k] = ghSync.resolveDisplayUrl(mapObj[k]);
+    });
+    return out;
+  }
+
   let drawerState = { open: false, mode: null, stayId: null, hotelName: null, wishId: null, brandId: null, fanId: null, propId: null };
   let activeModal = null;
   let lastRenderedTab = null;
@@ -41,8 +68,8 @@
     const resolved = store.resolveBrand(brandId, brandName);
     const color = store.getGroupColor(groupId || (resolved && resolved.groupId) || 'Independent & Regional');
     const bid = (resolved && resolved.id) || brandId || slugify(brandName || hotelName);
-    const customCompact = (store.state.customIcons.brands && store.state.customIcons.brands[bid]) || null;
-    const customFull = (store.state.customIcons.brandFull && store.state.customIcons.brandFull[bid]) || customCompact || null;
+    const customCompact = resolveIconUrl((store.state.customIcons.brands && store.state.customIcons.brands[bid]) || null);
+    const customFull = resolveIconUrl((store.state.customIcons.brandFull && store.state.customIcons.brandFull[bid]) || null) || customCompact || null;
 
     return Icons.renderBrandBadgeSVG(resolved, {
       size: size || 38,
@@ -55,7 +82,7 @@
       hotelName,
       brandName,
       moFanRegistry: store.moFanRegistry,
-      customMoFans: store.state.customIcons.moFans || {},
+      customMoFans: resolveIconMap(store.state.customIcons.moFans),
       moFanManifest: store.moFanManifest,
       logoManifest: store.logoManifest
     });
@@ -774,7 +801,7 @@
                     size: 56,
                     isLit: fan.isLit,
                     variant: 'compact',
-                    customUrl: (store.state.customIcons.moFans && store.state.customIcons.moFans[fan.id]) || null,
+                    customUrl: resolveIconUrl((store.state.customIcons.moFans && store.state.customIcons.moFans[fan.id]) || null),
                     localManifestPath: (store.moFanManifest && store.moFanManifest[fan.id]) || null
                   });
                   return `
@@ -819,7 +846,7 @@
                     color: g.activeColor,
                     brandId: g.brandIcon && g.brandIcon.id,
                     brandName: g.name,
-                    customUrl: (store.state.customIcons.brands && g.brandIcon && store.state.customIcons.brands[g.brandIcon.id]) || null,
+                    customUrl: resolveIconUrl((store.state.customIcons.brands && g.brandIcon && store.state.customIcons.brands[g.brandIcon.id]) || null),
                     logoManifest: store.logoManifest
                   });
                   return `
@@ -873,9 +900,9 @@
                   variant: 'compact',
                   color: g.activeColor,
                   brandId: b.id,
-                  customUrl: (store.state.customIcons.brands && store.state.customIcons.brands[b.id]) || null,
+                  customUrl: resolveIconUrl((store.state.customIcons.brands && store.state.customIcons.brands[b.id]) || null),
                   moFanRegistry: store.moFanRegistry,
-                  customMoFans: store.state.customIcons.moFans || {},
+                  customMoFans: resolveIconMap(store.state.customIcons.moFans),
                   moFanManifest: store.moFanManifest,
                   logoManifest: store.logoManifest
                 });
@@ -1184,7 +1211,8 @@
     `;
   }
 
-  function renderIconCustomizerHTML(title, previewHtml, localPathHint, currentCustomUrl, isDualLayer) {
+  function renderIconCustomizerHTML(title, previewHtml, localPathHint, currentCustomUrl, isDualLayer, hasResettableCustom) {
+    const showReset = hasResettableCustom !== undefined ? hasResettableCustom : Boolean(currentCustomUrl);
     return `
       <div class="drawer-section">
         <div class="drawer-section-title">${esc(title)}</div>
@@ -1215,7 +1243,7 @@
               ${Icons.UI_ICONS.image} 上传本地图片
               <input type="file" id="drawer-icon-upload" accept="image/*" style="display:none;" />
             </label>
-            ${currentCustomUrl ? `<button type="button" class="icon-btn" id="drawer-icon-reset" style="height:30px;font-size:0.74rem;">恢复默认图标</button>` : ''}
+            ${showReset ? `<button type="button" class="icon-btn" id="drawer-icon-reset" style="height:30px;font-size:0.74rem;">恢复默认图标</button>` : ''}
           </div>
         </div>
       </div>
@@ -1229,13 +1257,24 @@
       return sel && sel.value === 'full' ? 'brandFull' : 'brands';
     };
 
+    const urlInput = container.querySelector('#drawer-icon-url');
+    if (isDualLayer && urlInput) {
+      container.querySelectorAll('input[name="icon-layer"]').forEach(radio => {
+        radio.addEventListener('change', () => {
+          const layer = getLayerType();
+          const cur = (store.state.customIcons[layer] && store.state.customIcons[layer][iconKey]) || '';
+          urlInput.value = cur && !cur.startsWith('data:') ? cur : '';
+        });
+      });
+    }
+
     const urlBtn = container.querySelector('#drawer-icon-url-apply');
     if (urlBtn) {
       urlBtn.addEventListener('click', () => {
-        const val = (container.querySelector('#drawer-icon-url').value || '').trim();
+        const val = (urlInput ? urlInput.value : '').trim();
         if (!val) { showToast('请输入有效的图片 URL'); return; }
         store.setCustomIcon(getLayerType(), iconKey, val);
-        showToast('自定义图标链接已应用并保存');
+        showToast(ghSync && ghSync.isConnected() ? '自定义图标已应用，正在自动同步到 GitHub...' : '自定义图标已保存到当前浏览器（绑定 GitHub 同步可永久写入仓库）');
         renderDrawer();
       });
     }
@@ -1245,10 +1284,29 @@
       inp.addEventListener('change', (e) => {
         const file = e.target.files && e.target.files[0];
         if (!file) return;
+        const layerType = getLayerType();
         const reader = new FileReader();
-        reader.onload = () => {
-          store.setCustomIcon(getLayerType(), iconKey, reader.result);
-          showToast('本地图标已上传并保存');
+        reader.onload = async () => {
+          const dataUrl = reader.result;
+          if (ghSync && ghSync.isConnected()) {
+            try {
+              showToast('正在上传图标文件到 GitHub 仓库...');
+              const layerSuffix = layerType === 'brandFull' ? '-full' : (layerType === 'moFans' ? '-fan' : '');
+              const uploaded = await ghSync.uploadImageAsset(file, `${iconKey}${layerSuffix}`, dataUrl);
+              store.setCustomIcon(layerType, iconKey, uploaded.relUrl);
+              showToast('图标已上传至 GitHub 并自动同步档案');
+              renderDrawer();
+              return;
+            } catch (err) {
+              showToast(`图标上传仓库失败：${err.message || err}`);
+              return;
+            }
+          }
+          if (file.size > 400 * 1024) {
+            showToast('提示：图片较大，建议绑定「GitHub 同步」直传仓库避免占满本地缓存');
+          }
+          store.setCustomIcon(layerType, iconKey, dataUrl);
+          showToast('本地图标已应用（绑定 GitHub 同步可永久保存至仓库）');
           renderDrawer();
         };
         reader.readAsDataURL(file);
@@ -1260,7 +1318,7 @@
       resetBtn.addEventListener('click', () => {
         store.setCustomIcon(iconType, iconKey, null);
         if (isDualLayer) store.setCustomIcon('brandFull', iconKey, null);
-        showToast('已恢复默认官方/矢量图标');
+        showToast(ghSync && ghSync.isConnected() ? '已恢复默认图标并同步到 GitHub' : '已恢复默认官方/矢量图标');
         renderDrawer();
       });
     }
@@ -1332,7 +1390,8 @@
     const iconKeyType = isMO && fanEntry ? 'moFans' : 'brands';
     const iconKeyId = isMO && fanEntry ? fanEntry.id : (resolved ? resolved.id : slugify(s.brand || s.hotelName));
     const localPathHint = isMO && fanEntry ? fanEntry.localAssetPath : `assets/logos/${iconKeyId}.svg`;
-    const curCustom = (store.state.customIcons[iconKeyType] && store.state.customIcons[iconKeyType][iconKeyId]) || (store.state.customIcons.brandFull && store.state.customIcons.brandFull[iconKeyId]) || '';
+    const curCompact = (store.state.customIcons[iconKeyType] && store.state.customIcons[iconKeyType][iconKeyId]) || '';
+    const hasAnyCustom = Boolean(curCompact || (store.state.customIcons.brandFull && store.state.customIcons.brandFull[iconKeyId]));
 
     dr.innerHTML = `
       <div class="drawer-header">
@@ -1365,7 +1424,7 @@
           </div>
         </div>
 
-        ${renderIconCustomizerHTML(isMO ? '文华东方单店折扇替换（支持 URL / 本地上传）' : '双层品牌 Logo 替换（compactLogo / fullLogo）', heroLogo, localPathHint, curCustom, !isMO)}
+        ${renderIconCustomizerHTML(isMO ? '文华东方单店折扇替换（支持 URL / 本地上传）' : '双层品牌 Logo 替换（compactLogo / fullLogo）', heroLogo, localPathHint, curCompact, !isMO, hasAnyCustom)}
 
         <div class="drawer-section">
           <div class="drawer-section-title">归属与字段修正（自动持久化至本地）</div>
@@ -1463,6 +1522,17 @@
       }
     });
     document.getElementById('drawer-save-stay').addEventListener('click', () => {
+      const urlEl = dr.querySelector('#drawer-icon-url');
+      if (urlEl) {
+        const typedUrl = (urlEl.value || '').trim();
+        const selLayer = !isMO ? dr.querySelector('input[name="icon-layer"]:checked') : null;
+        const targetLayer = !isMO && selLayer && selLayer.value === 'full' ? 'brandFull' : iconKeyType;
+        const existingUrl = (store.state.customIcons[targetLayer] && store.state.customIcons[targetLayer][iconKeyId]) || '';
+        if (typedUrl && typedUrl !== existingUrl) {
+          store.setCustomIcon(targetLayer, iconKeyId, typedUrl);
+        }
+      }
+
       store.updateStay(s.id, Object.assign({
         group: document.getElementById('ed-group').value,
         brand: document.getElementById('ed-brand').value.trim(),
@@ -1552,7 +1622,7 @@
     const curFull = (store.state.customIcons.brandFull && store.state.customIcons.brandFull[targetBrand.id]) || curCompact || '';
     const heroLogo = Icons.renderBrandBadgeSVG(targetBrand, {
       size: 64, isLit: true, variant: 'full', color: targetGroup.activeColor, brandId: targetBrand.id,
-      customUrl: curCompact, customFullUrl: curFull, logoManifest: store.logoManifest
+      customUrl: resolveIconUrl(curCompact), customFullUrl: resolveIconUrl(curFull), logoManifest: store.logoManifest
     });
 
     dr.innerHTML = `
@@ -1581,7 +1651,7 @@
           </div>
         </div>
 
-        ${renderIconCustomizerHTML('双层官方 Logo 自定义（compactLogo / fullLogo）', heroLogo, targetBrand.compactLogo || `assets/logos/${targetBrand.id}.svg`, curCompact || curFull, true)}
+        ${renderIconCustomizerHTML('双层官方 Logo 自定义（compactLogo / fullLogo）', heroLogo, targetBrand.compactLogo || `assets/logos/${targetBrand.id}.svg`, curCompact, true, Boolean(curCompact || curFull))}
       </div>
     `;
 
@@ -1610,7 +1680,7 @@
     // Detail Drawer shows FULL OFFICIAL WIDE LOGO (e.g., full THE PENINSULA wordmark)!
     const heroLogo = Icons.renderBrandBadgeSVG(grp.brandIcon, {
       size: 64, isLit: true, variant: 'full', color: grp.activeColor, brandId: bid, brandName: grp.name,
-      customUrl: curCompact, customFullUrl: curFull, logoManifest: store.logoManifest
+      customUrl: resolveIconUrl(curCompact), customFullUrl: resolveIconUrl(curFull), logoManifest: store.logoManifest
     });
 
     dr.innerHTML = `
@@ -1640,7 +1710,7 @@
         </div>
 
         ${renderAwardsEditorSection(prop.name)}
-        ${renderIconCustomizerHTML(`${grp.name} 双层 Logo 管理（主页精简 compactLogo / 详情页全称 fullLogo）`, heroLogo, `assets/logos/${bid}.svg`, curCompact || curFull, true)}
+        ${renderIconCustomizerHTML(`${grp.name} 双层 Logo 管理（主页精简 compactLogo / 详情页全称 fullLogo）`, heroLogo, `assets/logos/${bid}.svg`, curCompact, true, Boolean(curCompact || curFull))}
       </div>
       <div class="drawer-footer">
         <span style="font-size:0.73rem;color:var(--ink-muted);">荣誉与点亮状态自动保存在本地</span>
@@ -1670,7 +1740,7 @@
     const curCustom = (store.state.customIcons.moFans && store.state.customIcons.moFans[fan.id]) || '';
     const fanSvg = Icons.renderMOFanSVG(fan, {
       size: 72, isLit: true, variant: 'full',
-      customUrl: curCustom || null,
+      customUrl: resolveIconUrl(curCustom) || null,
       localManifestPath: (store.moFanManifest && store.moFanManifest[fan.id]) || null
     });
 
@@ -1888,6 +1958,210 @@
         closeModal();
         showToast(`已新增入住记录：${rec.hotelName}`);
       });
+    } else if (type === 'githubSync' && ghSync) {
+      renderGitHubSyncModal(panel);
+    }
+  }
+
+  function formatSyncTime(iso) {
+    if (!iso) return '尚未同步';
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return iso;
+    const pad = n => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+  }
+
+  function renderHeaderSyncBadge() {
+    if (!ghSync) return;
+    const st = ghSync.getStatus();
+    const btn = document.getElementById('btn-github-sync');
+    const dot = document.getElementById('gh-sync-dot');
+    const label = document.getElementById('gh-sync-label');
+    if (!btn || !dot || !label) return;
+
+    dot.className = `sync-dot is-${st.status}`;
+    btn.classList.toggle('is-synced', st.status === 'synced');
+    btn.classList.toggle('is-error', st.status === 'error');
+
+    const labelMap = {
+      readonly: 'GitHub 同步',
+      idle: 'GitHub 已连',
+      pulling: '拉取中...',
+      pending: '待同步...',
+      syncing: '同步中...',
+      synced: '已同步 ✓',
+      error: '同步失败'
+    };
+    label.textContent = labelMap[st.status] || 'GitHub 同步';
+    btn.title = st.lastError ? `同步异常：${st.lastError}` : st.message;
+  }
+
+  function renderGitHubSyncModal(panel) {
+    if (!ghSync || !panel) return;
+    const cfg = ghSync.getConfig();
+    const st = ghSync.getStatus();
+    const repoUrl = `https://github.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}`;
+
+    panel.innerHTML = `
+      <div class="modal-head">
+        <div>
+          <div class="card-kicker">GITHUB DIRECT SYNC · ZERO BACKEND</div>
+          <h3 class="card-title">GitHub 仓库实时同步设置</h3>
+        </div>
+        <button class="icon-btn square" id="modal-close-btn">${Icons.UI_ICONS.close}</button>
+      </div>
+      <div class="modal-body" style="display:flex;flex-direction:column;gap:14px;">
+        <div class="sync-status-card ${st.status === 'error' ? 'is-error' : ''}">
+          <div style="display:flex;align-items:flex-start;gap:10px;min-width:0;flex:1;">
+            <span class="sync-dot is-${st.status}" style="margin-top:6px;"></span>
+            <div style="min-width:0;">
+              <div style="font-size:0.84rem;font-weight:600;color:var(--ink-primary);">${esc(st.message)}</div>
+              <div class="mono" style="font-size:0.71rem;color:var(--ink-muted);margin-top:2px;word-break:break-all;">
+                目标：<a href="${repoUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--accent-brass);">${esc(cfg.owner)}/${esc(cfg.repo)}</a> (${esc(cfg.branch)}) · ${esc(cfg.dataPath)}
+              </div>
+              <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:3px;">
+                最近同步：${esc(formatSyncTime(st.lastSyncedAt))}
+                ${st.lastCommitUrl ? ` · <a href="${esc(st.lastCommitUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent-brass);text-decoration:underline;">查看最新 Commit ↗</a>` : ''}
+              </div>
+              ${st.lastError ? `<div style="font-size:0.74rem;color:var(--accent-michelin);margin-top:6px;">错误详情：${esc(st.lastError)}</div>` : ''}
+            </div>
+          </div>
+          <span class="status-pill ${st.connected ? 'stayed' : 'recommended'}">${st.connected ? '可写自动同步' : '只读浏览'}</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label>GitHub 用户名 Owner</label>
+            <input class="form-control mono" id="gh-owner" value="${esc(cfg.owner)}" placeholder="zhang-nagato" />
+          </div>
+          <div class="form-field">
+            <label>仓库名称 Repo</label>
+            <input class="form-control mono" id="gh-repo" value="${esc(cfg.repo)}" placeholder="Travel" />
+          </div>
+          <div class="form-field">
+            <label>分支 Branch</label>
+            <input class="form-control mono" id="gh-branch" value="${esc(cfg.branch)}" placeholder="main" />
+          </div>
+          <div class="form-field">
+            <label>云端数据文件路径</label>
+            <input class="form-control mono" id="gh-data-path" value="${esc(cfg.dataPath)}" placeholder="hotel-stay-dashboard/data/user-state.json" />
+          </div>
+          <div class="form-field full">
+            <label>Fine-grained Personal Access Token（仅保存在当前浏览器本地，不会提交到仓库）</label>
+            <div class="sync-token-row">
+              <input type="password" class="form-control mono" id="gh-token" style="flex:1;" value="${esc(cfg.token)}" placeholder="github_pat_..." autocomplete="off" />
+              <button type="button" class="icon-btn" id="btn-gh-toggle-token" style="height:36px;">显示</button>
+            </div>
+          </div>
+          <div class="form-field full">
+            <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:0.78rem;color:var(--ink-primary);">
+              <input type="checkbox" id="gh-auto-sync" ${cfg.autoSync ? 'checked' : ''} />
+              每次在界面中增删改、修改图标链接或点亮印章后，自动同步并提交到 GitHub（1.5 秒防抖合并）
+            </label>
+          </div>
+        </div>
+
+        <details class="sync-guide" ${st.connected ? '' : 'open'}>
+          <summary>如何 30 秒创建最小权限 Fine-grained Token？（安全仅授权单仓库）</summary>
+          <ol>
+            <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub Fine-grained Token 创建页 ↗</a>，填写 Token 名称（如 <code>Travel Dashboard</code>）和有效期。</li>
+            <li>在 <strong>Repository access</strong> 中选择 <strong>Only select repositories</strong> → 仅勾选 <code>${esc(cfg.owner)}/${esc(cfg.repo)}</code>。</li>
+            <li>展开下方 <strong>Permissions → Repository permissions</strong>，找到 <strong>Contents</strong> 并选择 <strong>Read and write</strong>（其余全部保持 No access）。</li>
+            <li>点击底部 <strong>Generate token</strong>，复制生成的 <code>github_pat_...</code> 粘贴到上方输入框，点击「测试连接并保存」即可。</li>
+          </ol>
+        </details>
+
+        <div class="sync-actions-bar">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="icon-btn" id="btn-gh-pull">从 GitHub 拉取最新</button>
+            <button type="button" class="icon-btn" id="btn-gh-push" ${st.connected ? '' : 'disabled style="opacity:0.5;cursor:not-allowed;"'}>立即推送到 GitHub</button>
+            ${st.connected ? `<button type="button" class="icon-btn" id="btn-gh-disconnect" style="color:var(--accent-michelin);border-color:rgba(166,43,43,0.3);">清除本地 Token</button>` : ''}
+          </div>
+          <button type="button" class="icon-btn primary" id="btn-gh-save-test">测试连接并保存</button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+
+    const tokenInp = document.getElementById('gh-token');
+    const toggleBtn = document.getElementById('btn-gh-toggle-token');
+    if (toggleBtn && tokenInp) {
+      toggleBtn.addEventListener('click', () => {
+        const show = tokenInp.type === 'password';
+        tokenInp.type = show ? 'text' : 'password';
+        toggleBtn.textContent = show ? '隐藏' : '显示';
+      });
+    }
+
+    const readForm = () => ({
+      owner: (document.getElementById('gh-owner').value || '').trim(),
+      repo: (document.getElementById('gh-repo').value || '').trim(),
+      branch: (document.getElementById('gh-branch').value || '').trim() || 'main',
+      dataPath: (document.getElementById('gh-data-path').value || '').trim(),
+      token: (document.getElementById('gh-token').value || '').trim(),
+      autoSync: Boolean(document.getElementById('gh-auto-sync').checked)
+    });
+
+    const saveBtn = document.getElementById('btn-gh-save-test');
+    saveBtn.addEventListener('click', async () => {
+      const form = readForm();
+      if (!form.token) {
+        ghSync.saveConfig(form);
+        showToast('已保存仓库配置（未填写 Token，当前为只读模式）');
+        renderGitHubSyncModal(panel);
+        return;
+      }
+      saveBtn.disabled = true;
+      saveBtn.textContent = '正在验证权限...';
+      try {
+        await ghSync.testConnection(form);
+        ghSync.saveConfig(form);
+        showToast(`连接成功！已绑定 ${form.owner}/${form.repo}`);
+        const localMeta = store.getSyncMeta();
+        if (localMeta.dirty) {
+          await ghSync.pushToGitHub('sync local archive after connecting GitHub');
+        } else {
+          await ghSync.pullFromGitHub({ silent: false });
+        }
+        if (activeModal === 'githubSync') renderGitHubSyncModal(panel);
+      } catch (err) {
+        showToast(`连接失败：${err.message || err}`);
+        saveBtn.disabled = false;
+        saveBtn.textContent = '测试连接并保存';
+      }
+    });
+
+    const pullBtn = document.getElementById('btn-gh-pull');
+    pullBtn.addEventListener('click', async () => {
+      ghSync.saveConfig(readForm());
+      pullBtn.disabled = true;
+      pullBtn.textContent = '拉取中...';
+      await ghSync.pullFromGitHub({ force: true, silent: false });
+      if (drawerState.open) renderDrawer();
+      if (activeModal === 'githubSync') renderGitHubSyncModal(panel);
+    });
+
+    const pushBtn = document.getElementById('btn-gh-push');
+    if (pushBtn && st.connected) {
+      pushBtn.addEventListener('click', async () => {
+        ghSync.saveConfig(readForm());
+        pushBtn.disabled = true;
+        pushBtn.textContent = '推送中...';
+        await ghSync.pushToGitHub('manual sync from web UI');
+        if (activeModal === 'githubSync') renderGitHubSyncModal(panel);
+      });
+    }
+
+    const discBtn = document.getElementById('btn-gh-disconnect');
+    if (discBtn) {
+      discBtn.addEventListener('click', () => {
+        if (confirm('确定要清除当前浏览器中保存的 GitHub Token 吗？（不会删除仓库数据）')) {
+          ghSync.clearToken();
+          showToast('已清除本地 Token，切换为只读模式');
+          renderGitHubSyncModal(panel);
+        }
+      });
     }
   }
 
@@ -1943,6 +2217,8 @@
     const themeBtn = document.getElementById('btn-theme');
     if (themeBtn) themeBtn.addEventListener('click', () => store.setTheme(store.state.theme === 'dark' ? 'light' : 'dark'));
 
+    const ghBtn = document.getElementById('btn-github-sync');
+    if (ghBtn && ghSync) ghBtn.addEventListener('click', () => openModal('githubSync'));
     document.getElementById('btn-io-modal').addEventListener('click', () => openModal('io'));
     document.getElementById('btn-add-stay').addEventListener('click', () => openModal('addStay'));
     document.getElementById('drawer-backdrop').addEventListener('click', closeDrawer);
@@ -1955,8 +2231,21 @@
       }
     });
 
+    if (ghSync) {
+      ghSync.subscribe(() => {
+        renderHeaderSyncBadge();
+      });
+      renderHeaderSyncBadge();
+    }
+
     store.subscribe(renderApp);
     renderApp();
+
+    if (ghSync) {
+      ghSync.pullFromGitHub({ silent: true }).then((res) => {
+        if (res && res.applied && drawerState.open) renderDrawer();
+      });
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

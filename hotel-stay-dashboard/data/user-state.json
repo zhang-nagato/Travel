@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:34:39.403Z",
+  "updatedAt": "2026-12-24T07:34:44.161Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2139,7 +2139,8 @@
       "st-regis": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/IJJ60_regis-logo/regis-logo.svg",
       "the-grand-hotel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3lVePkRNjaNj2ljYFnKMkgxYQGnP2r40QqwBV5j0DaCCEq3COnCsFyS_&s=10",
       "midtown-richardson": "https://www.midtownrichardson.com/assets/img/LOGO_2.png",
-      "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10"
+      "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10",
+      "edition": "assets/custom/edition.svg?v=e29ed779"
     },
     "brandFull": {},
     "moFans": {

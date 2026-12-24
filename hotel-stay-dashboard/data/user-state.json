@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:26:34.083Z",
+  "updatedAt": "2026-12-24T07:26:55.088Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2138,7 +2138,8 @@
     },
     "brandFull": {},
     "moFans": {
-      "mo-hong-kong": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3NxSEs1c25SWUdETkNHSGlSZ0hGLnBuZyJ9:mandarin-oriental-hotel-group:IiWS8-WrCo32NHwUSJCKLb3OlLejVDaERhmjEgTknrc"
+      "mo-hong-kong": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3NxSEs1c25SWUdETkNHSGlSZ0hGLnBuZyJ9:mandarin-oriental-hotel-group:IiWS8-WrCo32NHwUSJCKLb3OlLejVDaERhmjEgTknrc",
+      "mo-pudong-shanghai": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2FYcU0xQVN4TVl1VDRWdEtSTWF2LnBuZyJ9:mandarin-oriental-hotel-group:8w962apu-id5uL1oU_SJvEDRThdRR3JS3cf-2T-LnYI"
     }
   },
   "manualLitBrands": [],

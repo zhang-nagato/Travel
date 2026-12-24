@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:25:33.748Z",
+  "updatedAt": "2026-12-24T12:25:53.469Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2322,7 +2322,8 @@
       "embassy-suites": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Embassy_Suites_Hotels.svg/1280px-Embassy_Suites_Hotels.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "tapestry": "https://stories.hilton.com/uploads/2022/04/Tapestry-Logo-Color_HR-1.png",
       "graduate": "https://www.hilton.com/modules/assets/svgs/logos/GU.svg",
-      "tempo": "https://stories.hilton.com/uploads/2022/04/Tempo-Logo-Black-1.png"
+      "tempo": "https://stories.hilton.com/uploads/2022/04/Tempo-Logo-Black-1.png",
+      "hilton-garden-inn": "https://stories-editor.hilton.com/wp-content/uploads/2022/04/HGI-Logo-Color_HR-1.png?w=1920&q=75"
     },
     "brandFull": {},
     "moFans": {

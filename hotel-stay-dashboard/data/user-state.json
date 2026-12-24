@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:56:16.207Z",
+  "updatedAt": "2026-12-24T07:56:39.990Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2167,7 +2167,8 @@
       "andaz": "https://images.seeklogo.com/logo-png/34/2/andaz-logo-png_seeklogo-346483.png",
       "unbound-collection": "https://images.seeklogo.com/logo-png/45/3/the-unbound-collection-by-hyatt-logo-png_seeklogo-451106.png",
       "hyatt-regency": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hyatt_Regency_Danang%2C_Corporate_logo%2C_March_2014.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "hyatt-centric": "https://wp.logos-download.com/wp-content/uploads/2019/06/Hyatt_Centric_Logo_text.png?dl"
+      "hyatt-centric": "https://wp.logos-download.com/wp-content/uploads/2019/06/Hyatt_Centric_Logo_text.png?dl",
+      "hyatt-place": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hyatt_Place_logo.svg/3840px-Hyatt_Place_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
     "brandFull": {},
     "moFans": {

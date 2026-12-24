@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:34:18.887Z",
+  "updatedAt": "2026-12-24T08:34:23.820Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2322,6 +2322,8 @@
     }
   },
   "manualLitBrands": [],
-  "manualLitFans": [],
+  "manualLitFans": [
+    "mo-wangfujing-beijing"
+  ],
   "manualLitProperties": []
 }

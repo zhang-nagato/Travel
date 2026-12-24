@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:47:30.709Z",
+  "updatedAt": "2026-12-24T07:48:59.759Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2160,7 +2160,8 @@
       "hotel-indigo": "https://upload.wikimedia.org/wikipedia/en/2/28/Hotel_Indigo_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
       "voco": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXDloC0nVa6JNx2xfis9LZEPJ97kQR1TY1umjBl015&s",
       "hualuxe": "https://development.ihg.com/sites/ihgplc/files/IHG/Hualuxe%20hotels%20and%20resorts/banner-logo.png",
-      "even-hotels": "https://upload.wikimedia.org/wikipedia/en/3/3f/EVEN_Hotels_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+      "even-hotels": "https://upload.wikimedia.org/wikipedia/en/3/3f/EVEN_Hotels_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "park-hyatt": "https://luxurylifestyleawards.com/wp-content/uploads/2019/07/logo-park-hyatt.png"
     },
     "brandFull": {},
     "moFans": {

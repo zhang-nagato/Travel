@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:52:05.308Z",
+  "updatedAt": "2026-12-24T07:52:15.344Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2164,8 +2164,7 @@
       "park-hyatt": "https://luxurylifestyleawards.com/wp-content/uploads/2019/07/logo-park-hyatt.png",
       "miraval": "https://images.seeklogo.com/logo-png/45/2/miraval-resorts-logo-png_seeklogo-451117.png",
       "grand-hyatt": "https://www.cathaypacific.com/content/dam/focal-point/cx/am-partner/holidays/hotel/grand-hyatt-photos/grand-hyatt-logo.originalimage.png",
-      "andaz": "https://images.seeklogo.com/logo-png/34/2/andaz-logo-png_seeklogo-346483.png",
-      "unbound-collection": "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest/scale-to-width-down/200?cb=20200511134504"
+      "andaz": "https://images.seeklogo.com/logo-png/34/2/andaz-logo-png_seeklogo-346483.png"
     },
     "brandFull": {},
     "moFans": {

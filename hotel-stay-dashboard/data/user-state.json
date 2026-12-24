@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:43:23.819Z",
+  "updatedAt": "2026-12-24T07:44:18.557Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2153,8 +2153,7 @@
       "four-points": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Four_Points_Logo_neu.svg/3840px-Four_Points_Logo_neu.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "fairfield": "https://upload.wikimedia.org/wikipedia/commons/7/79/Fairfield_by_Marriott_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "element": "https://upload.wikimedia.org/wikipedia/commons/1/16/Element_inspired_by_westin_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "lxr": "https://images.seeklogo.com/logo-png/56/2/lxr-hotel-logo-png_seeklogo-561990.png",
-      "doubletree": "https://images.seeklogo.com/logo-png/42/2/doubletree-by-hilton-logo-png_seeklogo-426340.png"
+      "lxr": "https://images.seeklogo.com/logo-png/56/2/lxr-hotel-logo-png_seeklogo-561990.png"
     },
     "brandFull": {},
     "moFans": {

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:35:25.921Z",
+  "updatedAt": "2026-12-24T07:35:45.417Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2141,7 +2141,8 @@
       "midtown-richardson": "https://www.midtownrichardson.com/assets/img/LOGO_2.png",
       "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10",
       "edition": "assets/custom/edition.svg?v=e29ed779",
-      "luxury-collection": "https://images.seeklogo.com/logo-png/30/2/the-luxury-collection-logo-png_seeklogo-307331.png"
+      "luxury-collection": "https://images.seeklogo.com/logo-png/30/2/the-luxury-collection-logo-png_seeklogo-307331.png",
+      "jw-marriott": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/JWMarriott.svg/1280px-JWMarriott.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
     },
     "brandFull": {},
     "moFans": {

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:33:53.179Z",
+  "updatedAt": "2026-12-24T12:34:27.283Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2336,7 +2336,8 @@
       "thompson": "https://upload.wikimedia.org/wikipedia/commons/8/80/Thompson_Seattle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
       "the-standard": "https://andrewchee.com/content/work/63-the-standard/100_andrew-chee_the-standard-hotels_alldayeveryday.png",
       "jdv-hyatt": "https://assets.talentronic.com/brands/logos/000/008/410/default/jdv.png?1686340962",
-      "hyatt-studios": "https://images.squarespace-cdn.com/content/v1/68cdbac861f49422a88cd4df/1778857884196-0WET3XJNR6HJBCZOGTUD/Hyatt+Studios+Logo.png"
+      "hyatt-studios": "https://images.squarespace-cdn.com/content/v1/68cdbac861f49422a88cd4df/1778857884196-0WET3XJNR6HJBCZOGTUD/Hyatt+Studios+Logo.png",
+      "impression-secrets": "https://vacations.united.com/globalassets/images/suppliers/hic/imp-logo-nm-black-rgb.png"
     },
     "brandFull": {},
     "moFans": {

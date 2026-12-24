@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Stay Archive · 个人酒店住宿档案看板</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Editorial Masthead & Multi-Dimensional Filter Bar -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <!-- Brand Masthead -->
+        <div class="masthead">
+          <div class="masthead-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 20h16M6 20V8l6-4 6 4v12M10 12h4M10 16h4"/>
+            </svg>
+          </div>
+          <div class="masthead-text">
+            <span class="masthead-kicker">THE ARCHIVE · PERSONAL DOSSIER</span>
+            <h1 class="masthead-title">个人酒店住宿档案</h1>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="page-nav" aria-label="主视图导航">
+          <button type="button" class="nav-pill active" data-tab="overview">总览看板</button>
+          <button type="button" class="nav-pill" data-tab="brands">品牌探索 <span class="pill-count" id="nav-count-brands">—</span></button>
+          <button type="button" class="nav-pill" data-tab="ledger">入住明细 <span class="pill-count" id="nav-count-ledger">—</span></button>
+        </nav>
+
+        <!-- Global Metric Switcher + Actions -->
+        <div class="header-controls">
+          <div class="metric-switcher" role="group" aria-label="全局统计度量">
+            <button type="button" class="metric-btn active" data-metric="nights">晚数</button>
+            <button type="button" class="metric-btn" data-metric="spend">现金花费</button>
+            <button type="button" class="metric-btn" data-metric="stays">入住段数</button>
+          </div>
+
+          <select id="currency-select" class="currency-select" title="展示币种换算">
+            <option value="CNY">CNY ¥</option>
+            <option value="USD">USD $</option>
+            <option value="HKD">HKD HK$</option>
+            <option value="EUR">EUR €</option>
+            <option value="JPY">JPY ¥</option>
+          </select>
+
+          <button type="button" class="icon-btn" id="btn-io-modal" title="导入 / 导出 CSV & JSON">导入/导出</button>
+          <button type="button" class="icon-btn primary" id="btn-add-stay">+ 新增</button>
+          <button type="button" class="icon-btn square" id="btn-theme" aria-label="切换明暗主题"></button>
+        </div>
+      </div>
+
+      <!-- Multi-Dimensional Cross-Filter Ribbon -->
+      <div class="filter-bar">
+        <div class="filter-selects">
+          <label class="filter-group">
+            <span class="filter-label">年份</span>
+            <select id="filter-year" class="filter-select"></select>
+          </label>
+          <label class="filter-group">
+            <span class="filter-label">集团</span>
+            <select id="filter-group" class="filter-select"></select>
+          </label>
+          <label class="filter-group">
+            <span class="filter-label">档次</span>
+            <select id="filter-tier" class="filter-select"></select>
+          </label>
+          <label class="filter-group">
+            <span class="filter-label">城市</span>
+            <select id="filter-city" class="filter-select"></select>
+          </label>
+          <label class="filter-group">
+            <span class="filter-label">支付</span>
+            <select id="filter-payment" class="filter-select"></select>
+          </label>
+          <label class="filter-group">
+            <span class="filter-label">目的</span>
+            <select id="filter-purpose" class="filter-select"></select>
+          </label>
+        </div>
+
+        <div class="active-filters-row" id="active-filters-row"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace Root -->
+  <main class="main-container" id="app-root"></main>
+
+  <!-- Editorial Colophon Footer -->
+  <footer class="site-footer">
+    <span>THE STAY ARCHIVE · Editorial Bento Edition · 数据源：<code class="mono">Stays.xlsx</code></span>
+    <span>配置目录：<code class="mono">data/awardsRegistry.json</code> · <code class="mono">data/moFanRegistry.json</code> · <code class="mono">assets/logos/</code> · <code class="mono">assets/mo-fans/</code></span>
+  </footer>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="detail-drawer" id="detail-drawer" aria-label="详情抽屉"></aside>
+
+  <!-- Modal Backdrop (Import/Export & New Stay) -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-panel" id="modal-panel"></div>
+  </div>
+
+  <!-- Interactive Chart Tooltip & Toast Notifications -->
+  <div id="chart-tooltip" role="tooltip"></div>
+  <div id="toast-stack" aria-live="polite"></div>
+
+  <!-- Zero-Build Scripts (Works directly via double-click file:// AND http://) -->
+  <script src="data/bundle-data.js"></script>
+  <script src="js/svgIcons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

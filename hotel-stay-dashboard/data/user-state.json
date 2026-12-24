@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T08:42:13.748Z",
+  "updatedAt": "2026-12-24T08:43:48.767Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2334,7 +2334,8 @@
       "mo-vienna": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/gJuzGRUhMkPkxheFfg2w.png",
       "mo-amsterdam": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/MHZoeVCBctQ7CntVRZ2z.png",
       "mo-zurich": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1ZkRVk5aHpiRjVuWFEzMlIyc3NyLnBuZyJ9:mandarin-oriental-hotel-group:hj1FR4vhWJ4tZMlZ1mNmPSaArT-llHBfhpQveJyhnOM",
-      "mo-prague": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2F1c1pmdFZNWDR6a0VacGljdVJrLnBuZyJ9:mandarin-oriental-hotel-group:v5Q84lHyEcu0iGUFATwBlgb0oaZ_Zw7Xoj4bmloAjoE"
+      "mo-prague": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL2F1c1pmdFZNWDR6a0VacGljdVJrLnBuZyJ9:mandarin-oriental-hotel-group:v5Q84lHyEcu0iGUFATwBlgb0oaZ_Zw7Xoj4bmloAjoE",
+      "mo-hyde-park-london": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3NITTk1WFZVYXdLSG9FaUMzaEZHLnBuZyJ9:mandarin-oriental-hotel-group:0w7mUbCHx9pigvSALVjInS-4YTy3siwW5pfYIKTpo2Q"
     }
   },
   "manualLitBrands": [],

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:24:20.250Z",
+  "updatedAt": "2026-12-24T12:25:12.157Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2320,7 +2320,8 @@
       "ruby": "https://development.ihg.com/sites/ihgplc/files/2025-10/ruby-new-logo.png",
       "garner": "https://development.ihg.com/sites/ihgplc/files/IHG/Brand%20logos/Garner-logo-black_0.png",
       "embassy-suites": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Embassy_Suites_Hotels.svg/1280px-Embassy_Suites_Hotels.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "tapestry": "https://stories.hilton.com/uploads/2022/04/Tapestry-Logo-Color_HR-1.png"
+      "tapestry": "https://stories.hilton.com/uploads/2022/04/Tapestry-Logo-Color_HR-1.png",
+      "graduate": "https://www.hilton.com/modules/assets/svgs/logos/GU.svg"
     },
     "brandFull": {},
     "moFans": {

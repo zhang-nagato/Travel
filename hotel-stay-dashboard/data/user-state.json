@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:29:16.804Z",
+  "updatedAt": "2026-12-24T07:29:45.869Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2136,8 +2136,7 @@
     "brands": {
       "ac-hotels": "https://upload.wikimedia.org/wikipedia/commons/0/0e/AC_Hotels_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "ritz-carlton-reserve": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/10/I5LHF_RCRlogo2/RCRlogo2.png",
-      "st-regis": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/IJJ60_regis-logo/regis-logo.svg",
-      "midtown-richardson": "https://www.midtownrichardson.com/assets/img/Midtown_LOGO.png"
+      "st-regis": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/IJJ60_regis-logo/regis-logo.svg"
     },
     "brandFull": {},
     "moFans": {

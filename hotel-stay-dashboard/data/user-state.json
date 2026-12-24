@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:34:23.238Z",
+  "updatedAt": "2026-12-24T07:34:39.403Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2139,8 +2139,7 @@
       "st-regis": "https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/IJJ60_regis-logo/regis-logo.svg",
       "the-grand-hotel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3lVePkRNjaNj2ljYFnKMkgxYQGnP2r40QqwBV5j0DaCCEq3COnCsFyS_&s=10",
       "midtown-richardson": "https://www.midtownrichardson.com/assets/img/LOGO_2.png",
-      "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10",
-      "edition": "https://us-east.storage.cloudconvert.com/tasks/fc396e8f-d871-447b-8a2e-41d4fa42829c/edition-hotels-vector-logo.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=4IHMKOIL72BVGP3SDS2C%2F20261224%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20261224T073408Z&X-Amz-Expires=86400&X-Amz-Signature=0f318e087646add2a7ba35d0d223345ebfb007be6c805849d877092913f62ff8&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3Dedition-hotels-vector-logo.svg&response-content-type=image%2Fsvg%2Bxml&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+      "del-style": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTLubWM6P37zQ48vYCz_oMiiubeLyXSbXdg7OLqNvf1kUoOEk-xv9jdP8&s=10"
     },
     "brandFull": {},
     "moFans": {

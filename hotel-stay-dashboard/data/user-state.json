@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:44:18.557Z",
+  "updatedAt": "2026-12-24T07:45:07.797Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2154,7 +2154,8 @@
       "fairfield": "https://upload.wikimedia.org/wikipedia/commons/7/79/Fairfield_by_Marriott_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "element": "https://upload.wikimedia.org/wikipedia/commons/1/16/Element_inspired_by_westin_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "lxr": "https://images.seeklogo.com/logo-png/56/2/lxr-hotel-logo-png_seeklogo-561990.png",
-      "doubletree": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN1lm0j5YL-_rlWxsmJVeNo5Ztgtk0YBjb6z1039slmUBKPEq57X91-O0&s=10"
+      "doubletree": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN1lm0j5YL-_rlWxsmJVeNo5Ztgtk0YBjb6z1039slmUBKPEq57X91-O0&s=10",
+      "intercontinental": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/51/InterContinentalLogo.svg/1280px-InterContinentalLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
     },
     "brandFull": {},
     "moFans": {

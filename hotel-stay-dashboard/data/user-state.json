@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T07:49:39.234Z",
+  "updatedAt": "2026-12-24T07:50:10.333Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2162,7 +2162,8 @@
       "hualuxe": "https://development.ihg.com/sites/ihgplc/files/IHG/Hualuxe%20hotels%20and%20resorts/banner-logo.png",
       "even-hotels": "https://upload.wikimedia.org/wikipedia/en/3/3f/EVEN_Hotels_by_IHG_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
       "park-hyatt": "https://luxurylifestyleawards.com/wp-content/uploads/2019/07/logo-park-hyatt.png",
-      "miraval": "https://images.seeklogo.com/logo-png/45/2/miraval-resorts-logo-png_seeklogo-451117.png"
+      "miraval": "https://images.seeklogo.com/logo-png/45/2/miraval-resorts-logo-png_seeklogo-451117.png",
+      "grand-hyatt": "https://www.cathaypacific.com/content/dam/focal-point/cx/am-partner/holidays/hotel/grand-hyatt-photos/grand-hyatt-logo.originalimage.png"
     },
     "brandFull": {},
     "moFans": {

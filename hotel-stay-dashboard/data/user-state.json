@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-24T12:57:44.259Z",
+  "updatedAt": "2026-12-24T12:58:08.888Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2340,7 +2340,8 @@
       "impression-secrets": "https://vacations.united.com/globalassets/images/suppliers/hic/imp-logo-nm-black-rgb.png",
       "hyatt-ziva": "https://wp.logos-download.com/wp-content/uploads/2024/02/Hyatt_Zilara__Hyatt_Ziva_Resorts_Logo.png?dl",
       "emblems": "https://www.emblemscollection.com/wp-content/themes/emblems-new-design/img/Gold_MEDALLION_EMBLEMS_RGB3.svg",
-      "mgallery": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mgallery.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      "mgallery": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mgallery.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "grand-mercure": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Grand_Mercure_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     },
     "brandFull": {},
     "moFans": {

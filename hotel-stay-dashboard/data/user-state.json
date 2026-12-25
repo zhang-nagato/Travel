@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-25T05:46:33.775Z",
+  "updatedAt": "2026-12-25T05:47:09.422Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2386,7 +2386,8 @@
       "mo-jumeira-dubai": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3lNcXBta1Bpb2pGZ2hDbmZ4OFBTLnBuZyJ9:mandarin-oriental-hotel-group:cLbIBqaWtaTf3lTuQFBpIWaGEaFeNy0zEXtDXMbhgaQ",
       "mo-downtown-dubai": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/jC6JRdgmvuxLqhKedvmy.png",
       "mo-abu-dhabi": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3BBVzNtaExEQXR5UzFyOW5KcHlkLnBuZyJ9:mandarin-oriental-hotel-group:lpBFn-bhQWe78zVyWk2s7bI2PaT2J9Bu3V2mFzjK_nA",
-      "mo-doha": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1BEZ1M4YVBYeGFYaG5QaDRBa3BNLnBuZyJ9:mandarin-oriental-hotel-group:UcOqeZmBQOCkw2E5rKJNmf6OXAzl8rahi_S-FrEteFI"
+      "mo-doha": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1BEZ1M4YVBYeGFYaG5QaDRBa3BNLnBuZyJ9:mandarin-oriental-hotel-group:UcOqeZmBQOCkw2E5rKJNmf6OXAzl8rahi_S-FrEteFI",
+      "mo-riyadh": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcLzJKUGlzd3NZNHVRSlVzcXR2c1ZQLnBuZyJ9:mandarin-oriental-hotel-group:mnHDpJy1cZOT7twj-RDAVCd5mlFXE7aFvx1PTsaYPkk"
     }
   },
   "manualLitBrands": [],

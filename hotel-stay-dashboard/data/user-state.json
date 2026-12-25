@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-25T05:47:36.225Z",
+  "updatedAt": "2026-12-25T05:48:04.116Z",
   "stays": [
     {
       "id": "stay-001",
@@ -2388,7 +2388,8 @@
       "mo-abu-dhabi": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL3BBVzNtaExEQXR5UzFyOW5KcHlkLnBuZyJ9:mandarin-oriental-hotel-group:lpBFn-bhQWe78zVyWk2s7bI2PaT2J9Bu3V2mFzjK_nA",
       "mo-doha": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL1BEZ1M4YVBYeGFYaG5QaDRBa3BNLnBuZyJ9:mandarin-oriental-hotel-group:UcOqeZmBQOCkw2E5rKJNmf6OXAzl8rahi_S-FrEteFI",
       "mo-riyadh": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcLzJKUGlzd3NZNHVRSlVzcXR2c1ZQLnBuZyJ9:mandarin-oriental-hotel-group:mnHDpJy1cZOT7twj-RDAVCd5mlFXE7aFvx1PTsaYPkk",
-      "mo-muscat": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcLzU0TFBQRnIzVVNwSlRMeDRaVFRGLnBuZyJ9:mandarin-oriental-hotel-group:QJm9yT4g4WO4ZEoCQH5J4ZEEJG3r3qyigzw2a9sUiRY"
+      "mo-muscat": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcLzU0TFBQRnIzVVNwSlRMeDRaVFRGLnBuZyJ9:mandarin-oriental-hotel-group:QJm9yT4g4WO4ZEoCQH5J4ZEEJG3r3qyigzw2a9sUiRY",
+      "mo-marrakech": "https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJvYXV0aCI6eyJjbGllbnRfaWQiOiJzaXRlY29yZSJ9LCJwYXRoIjoibWFuZGFyaW4tb3JpZW50YWwtaG90ZWwtZ3JvdXBcL2ZpbGVcL0d6Zk50V1lkTm5jaGFQQ1cyUndrLnBuZyJ9:mandarin-oriental-hotel-group:ZAAXnZy-d3APEOdZmfUQXYFjghfeBkhAiBAxDhzT39g"
     }
   },
   "manualLitBrands": [],

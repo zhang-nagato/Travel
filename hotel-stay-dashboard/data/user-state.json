@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updatedAt": "2026-12-27T07:33:25.302Z",
+  "updatedAt": "2026-12-28T10:00:52.835Z",
   "stays": [
     {
       "id": "stay-001",
@@ -165,7 +165,7 @@
       "serviceRating": 5,
       "locationRating": 1,
       "foodRating": 2,
-      "notes": "",
+      "notes": "#7018",
       "basePointsEarned": 0,
       "bonusPointsEarned": 0,
       "extraPointsEarned": 0,

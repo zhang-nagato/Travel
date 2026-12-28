@@ -5,6 +5,7 @@
 
 [![打开 Hotel Stay Dashboard 可视化看板](https://img.shields.io/badge/%F0%9F%8C%90_%E6%89%93%E5%BC%80%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9C%8B%E6%9D%BF-Hotel_Stay_Dashboard-B08D57?style=for-the-badge)](https://zhang-nagato.github.io/Travel/hotel-stay-dashboard/)
 [![打开 Shanghai New Year Itinerary 行程手账](https://img.shields.io/badge/%F0%9F%8C%86_%E6%89%93%E5%BC%80%E8%A1%8C%E7%A8%8B%E6%89%8B%E8%B4%A6-Shanghai_New_Year_Itinerary-283B66?style=for-the-badge)](https://zhang-nagato.github.io/Travel/Shanghai%20New%20Year%20Itinerary/)
+[![打开 Travel Review & Plan 全球足迹与规划图集](https://img.shields.io/badge/%F0%9F%8C%8D_%E6%89%93%E5%BC%80%E5%85%A8%E7%90%83%E8%B6%B3%E8%BF%B9%E5%9B%BE%E9%9B%86-Travel_Review_%26_Plan-0052CC?style=for-the-badge)](https://zhang-nagato.github.io/Travel/travel-review-plan/interactive_travel_atlas.html)
 [![打开项目导航首页](https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F_%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%88%AA%E9%A6%96%E9%A1%B5-Travel_Portal-3D5A45?style=for-the-badge)](https://zhang-nagato.github.io/Travel/)
 
 ---
@@ -13,6 +14,7 @@
 
 - **Hotel Stay Dashboard（个人酒店住宿档案看板）**：https://zhang-nagato.github.io/Travel/hotel-stay-dashboard/
 - **Shanghai New Year Itinerary（2026–2027 上海跨年四日慢旅手账）**：https://zhang-nagato.github.io/Travel/Shanghai%20New%20Year%20Itinerary/
+- **Travel Review & Plan（全球足迹档案与 19 线深度出行规划）**：https://zhang-nagato.github.io/Travel/travel-review-plan/interactive_travel_atlas.html
 - **项目导航首页**：https://zhang-nagato.github.io/Travel/
 
 ---
@@ -38,3 +40,17 @@
 - **可视化入口与说明**：[`README.md`](./Shanghai%20New%20Year%20Itinerary/README.md)
 - **核心页面**：[`index.html`](./Shanghai%20New%20Year%20Itinerary/index.html)
 - **地图与图片资产**：[`assets/`](./Shanghai%20New%20Year%20Itinerary/assets/)（`leaflet.js`、`leaflet.css`）、[`images/`](./Shanghai%20New%20Year%20Itinerary/images/)（17 张行程与食材配图）
+
+---
+
+### [`travel-review-plan/`](./travel-review-plan/) — Travel Review & Plan（全球足迹档案与 19 线深度出行规划）
+
+涵盖 **54 个已到访地点**、**2 个机场转机枢纽** 与 **19 趟未来独立出行** 的交互式全球足迹图集与深度研究报告，配套 7 幅专题静态地图、地理边界数据与构建脚本。
+
+- **可视化入口与说明**：[`README.md`](./travel-review-plan/README.md)
+- **交互式图集页面**：[`interactive_travel_atlas.html`](./travel-review-plan/interactive_travel_atlas.html)
+- **深度文字报告**：[`travel_review_and_plan.md`](./travel-review-plan/travel_review_and_plan.md)
+- **专题地图**：[`maps/`](./travel-review-plan/maps/)（7 张高分辨率 PNG 专题图）
+- **数据与地理底图**：[`data/`](./travel-review-plan/data/)（`travel_data.json` 及 `geo/` 下全球与中国边界 GeoJSON/JSON）
+- **照片与前端依赖**：[`assets/`](./travel-review-plan/assets/)（参考摄影与 `PHOTO_CREDITS.json`、`leaflet.js`/`leaflet.css`）
+- **构建与校验脚本**：[`scripts/`](./travel-review-plan/scripts/)（数据生成、地图绘制、报告与 HTML 编译及校验脚本）

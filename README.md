@@ -6,6 +6,8 @@
 [![打开 Hotel Stay Dashboard 可视化看板](https://img.shields.io/badge/%F0%9F%8C%90_%E6%89%93%E5%BC%80%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9C%8B%E6%9D%BF-Hotel_Stay_Dashboard-B08D57?style=for-the-badge)](https://zhang-nagato.github.io/Travel/hotel-stay-dashboard/)
 [![打开 Shanghai New Year Itinerary 行程手账](https://img.shields.io/badge/%F0%9F%8C%86_%E6%89%93%E5%BC%80%E8%A1%8C%E7%A8%8B%E6%89%8B%E8%B4%A6-Shanghai_New_Year_Itinerary-283B66?style=for-the-badge)](https://zhang-nagato.github.io/Travel/Shanghai%20New%20Year%20Itinerary/)
 [![打开 Travel Review & Plan 全球足迹与规划图集](https://img.shields.io/badge/%F0%9F%8C%8D_%E6%89%93%E5%BC%80%E5%85%A8%E7%90%83%E8%B6%B3%E8%BF%B9%E5%9B%BE%E9%9B%86-Travel_Review_%26_Plan-0052CC?style=for-the-badge)](https://zhang-nagato.github.io/Travel/travel-review-plan/interactive_travel_atlas.html)
+[![打开历史足迹特辑](https://img.shields.io/badge/%F0%9F%A7%AD_%E5%85%B8%E8%97%8F%E8%B6%B3%E8%BF%B9%E7%89%B9%E8%BE%91-Visited_Footprint_Map-1B5E20?style=for-the-badge)](https://zhang-nagato.github.io/Travel/Travel%20History%20And%2015%20Year%20Plan/visited_footprint_map.html)
+[![打开未来15年旅行规划](https://img.shields.io/badge/%E2%9C%88%EF%B8%8F_15%E5%B9%B4%E6%97%85%E8%A1%8C%E8%A7%84%E5%88%92-15_Year_Plan_Map-0D47A1?style=for-the-badge)](https://zhang-nagato.github.io/Travel/Travel%20History%20And%2015%20Year%20Plan/fifteen_year_plan_map.html)
 [![打开项目导航首页](https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F_%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%88%AA%E9%A6%96%E9%A1%B5-Travel_Portal-3D5A45?style=for-the-badge)](https://zhang-nagato.github.io/Travel/)
 
 ---
@@ -15,6 +17,8 @@
 - **Hotel Stay Dashboard（个人酒店住宿档案看板）**：https://zhang-nagato.github.io/Travel/hotel-stay-dashboard/
 - **Shanghai New Year Itinerary（2026–2027 上海跨年四日慢旅手账）**：https://zhang-nagato.github.io/Travel/Shanghai%20New%20Year%20Itinerary/
 - **Travel Review & Plan（全球足迹档案与 19 线深度出行规划）**：https://zhang-nagato.github.io/Travel/travel-review-plan/interactive_travel_atlas.html
+- **Travel History And 15 Year Plan — 历史足迹典藏特辑**：https://zhang-nagato.github.io/Travel/Travel%20History%20And%2015%20Year%20Plan/visited_footprint_map.html
+- **Travel History And 15 Year Plan — 未来 15 年旅行规划（2027–2041）**：https://zhang-nagato.github.io/Travel/Travel%20History%20And%2015%20Year%20Plan/fifteen_year_plan_map.html
 - **项目导航首页**：https://zhang-nagato.github.io/Travel/
 
 ---
@@ -54,3 +58,14 @@
 - **数据与地理底图**：[`data/`](./travel-review-plan/data/)（`travel_data.json` 及 `geo/` 下全球与中国边界 GeoJSON/JSON）
 - **照片与前端依赖**：[`assets/`](./travel-review-plan/assets/)（参考摄影与 `PHOTO_CREDITS.json`、`leaflet.js`/`leaflet.css`）
 - **构建与校验脚本**：[`scripts/`](./travel-review-plan/scripts/)（数据生成、地图绘制、报告与 HTML 编译及校验脚本）
+
+---
+
+### [`Travel History And 15 Year Plan/`](./Travel%20History%20And%2015%20Year%20Plan/) — Travel History And 15 Year Plan（典藏足迹特辑 & 2027–2041 未来 15 年旅行规划）
+
+Lonely Planet 杂志社论风格的交互式双专题地图成品，包含世界与分区域打卡地图、36 座名馆与 19 次旅居酒店典藏，以及 2027–2041 未来 15 年三阶段深度旅行攻略，并完整归档了矢量切图、地理图层数据、高清配图与构建脚本。
+
+- **可视化入口与说明**：[`README.md`](./Travel%20History%20And%2015%20Year%20Plan/README.md)
+- **交互式成品页面**：[`visited_footprint_map.html`](./Travel%20History%20And%2015%20Year%20Plan/visited_footprint_map.html)、[`fifteen_year_plan_map.html`](./Travel%20History%20And%2015%20Year%20Plan/fifteen_year_plan_map.html)
+- **矢量切图与图片资产**：[`cutouts/`](./Travel%20History%20And%2015%20Year%20Plan/cutouts/)（4 幅 SVG 分区图）、[`images/`](./Travel%20History%20And%2015%20Year%20Plan/images/)（原图与优化图集）
+- **地理数据与构建脚本**：[`data/`](./Travel%20History%20And%2015%20Year%20Plan/data/)（边界与图层 JSON）、[`scripts/`](./Travel%20History%20And%2015%20Year%20Plan/scripts/)（切图、地理处理与校验脚本）
